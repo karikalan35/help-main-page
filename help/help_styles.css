@@ -1,0 +1,92 @@
+body {
+    font-family:Poppins Regular;
+    background: #efface;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color:#878787; 
+    padding: 20px 0;            
+    text-align: center;          
+}
+
+section {
+    width: 80%;
+    margin: 20px auto;
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+}
+
+section ol {
+    display: grid;
+    gap: 20px;                            
+    padding: 0;
+    list-style: none;                      
+}
+
+section ol li {
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    padding: 15px;
+    background-color: #f9f9f9;
+    box-sizing: border-box;
+}
+
+section ol li h4 {
+    margin: 0 0 10px 0;
+    font-size: 16px;   
+    color: #878787;
+}
+
+
+section ol li p {
+    margin: 0;
+    font-size: 14px;   
+    line-height: 1.5;
+}
+
+
+section ol li:hover {
+    background-color: #e3e4e4;
+}
+
+h2 {
+    color: #878787;
+    margin-top: 0;
+    text-align: center;
+}
+
+form input, form textarea, form button {
+    display: block;
+    width: 95%;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+.help-form textarea {
+    resize: vertical;
+    overflow-wrap: break-word; 
+}
+
+form button {
+    background: #878787;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+form button:hover {
+    background: #636262;
+}
+
+.form-message {
+    margin-top: 10px;
+    font-weight: bold;
+    color: green; 
+}
+
